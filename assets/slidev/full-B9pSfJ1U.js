@@ -1,0 +1,1 @@
+import{X as l,h as s,a2 as o}from"../modules/vue-DF-J77Ew.js";import{a as t}from"../index-hxF-RW9M.js";const a={},c={class:"slidev-layout full w-full h-full"};function r(e,n){return l(),s("div",c,[o(e.$slots,"default",{class:"w-full h-full"})])}const _=t(a,[["render",r]]);export{_ as I};
